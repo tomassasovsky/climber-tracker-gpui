@@ -1,0 +1,9 @@
+.DS_Store
+target
+bench.log
+# The pose model is not stored here: run Scripts/get-model.sh
+models/
+*.pt
+*.onnx
+*.mov
+*.mp4
